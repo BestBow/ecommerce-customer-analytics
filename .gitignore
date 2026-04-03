@@ -1,0 +1,5 @@
+data/online_retail_II.csv
+ecommerce.db
+__pycache__/
+*.pyc
+.DS_Store
