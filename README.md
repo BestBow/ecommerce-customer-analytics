@@ -122,14 +122,6 @@ Rule-based segmentation as baseline:
 - `recency_vs_monetary.png` — Scatter plot of clusters
 - `rfm_per_cluster.png` — Normalized RFM comparison per segment
 
-### Tableau Dashboard
-📌 [View Live Dashboard](#) ← replace with your Tableau Public URL
-
-Includes:
-- Customer segment breakdown
-- Monthly revenue trend
-- Revenue by country (map)
-
 ---
 
 ## ▶️ How to Run
